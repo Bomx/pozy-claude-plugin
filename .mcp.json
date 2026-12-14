@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pozy": {
+      "type": "http",
+      "url": "https://mcp.pozy.ai/directory"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pozy",
+  "owner": {
+    "name": "Pozy",
+    "email": "support@pozy.ai"
+  },
+  "plugins": [
+    {
+      "name": "pozy",
+      "source": "./",
+      "category": "productivity"
+    }
+  ],
+  "metadata": {
+    "description": "Plan and schedule social posts, draft inbox replies, compare post performance and review ad campaigns across your connected accounts."
+  }
+}
