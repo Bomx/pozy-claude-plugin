@@ -1,7 +1,7 @@
 {
   "name": "pozy",
   "displayName": "Pozy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan and schedule social posts, draft inbox replies, compare post performance and review ad campaigns across your connected accounts.",
   "author": {
     "name": "Pozy",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://pozy.ai",
   "repository": "https://github.com/Bomx/pozy-claude-plugin",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://pozy.ai/docs/mcp/directory",
   "supportUrl": "https://pozy.ai/support",
   "privacyPolicyUrl": "https://pozy.ai/legal/privacy",
