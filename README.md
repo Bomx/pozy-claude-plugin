@@ -1,4 +1,4 @@
-# Pozy: Social Media & Ads
+# Pozy
 
 Ask Claude which posts earned the most saves last week. Pick one, turn it into a new draft for each channel, and choose when each version should go live. Pozy keeps the drafts, scheduled posts and results in the workspace you select.
 
